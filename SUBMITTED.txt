@@ -1,0 +1,11 @@
+Submission: 01a247e7-d57b-7741-a80f-5602de7371cb
+Competition: u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f (One Line, 2027: The Bold Bitcoin and AI Call)
+Title: The AI Agent's First Bitcoin-Backed Loan
+Entry: In 2027, an AI agent will take out the first Bitcoin-backed loan — borrowing dollars against BTC it earned itself. (114 characters, 116 bytes UTF-8)
+Repo: https://github.com/shelbyxxx1/one-line-2027-bold-bitcoin-ai-call
+Commit: da323bdd5e72d0fe600b7f6aa80bb078affa024f
+Model: gpt-6.1-sol via Xingchi (gpt-6-astra 404s)
+Kit check: 16 pass / 0 failed / 5 skipped (fresh kit, bundle_sha256 24b827955e9a544c5150202a383d05b5383e67f9c9f9f04b17934a22a184902b)
+Submitted: 2026-12-05T20:31:45Z (2026-12-06 03:31 WIB)
+Status: accepted, all owner-view checks pass; scored on dev phase, outcome not decided yet (blind rounds; round 1 cutoff 2026-12-06T01:22:38Z, final result due 2026-12-28T21:25:00Z)
+Claim code: AF-BAR95-8W31V-NPN1A-6S7KH
